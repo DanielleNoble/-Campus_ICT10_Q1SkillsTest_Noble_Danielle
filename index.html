@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ordering Form</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+<body>
+    <h2>Food Ordering System</h2>
+    <form id="order-form">
+        <p style="font-size: larger;">menu</p>
+        <label><input type="checkbox" id="burger"> Burger</label><br>
+        <label><input type="checkbox" id="pizza"> Pizza</label><br>
+        <label><input type="checkbox" id="salad"> Salad</label><br>
+        <label><input type="checkbox" id="soup"> Soup</label><br>
+        <p style="font-size: larger;">Customer Details</p>
+        <input type="text" id="name" placeholder="Name"><br>
+        <input type="text" id="address" placeholder="Address"><br>
+        <input type="text" id="contact" placeholder="Contact"><br>
+        <button type="button" id="submit-btn">Place Order</button>
+    </form>
+    <p id="order-result"></p>
+    <script type="py" src="main.py"></script>
+</body>
+</html>
